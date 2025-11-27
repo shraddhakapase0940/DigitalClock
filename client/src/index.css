@@ -1,0 +1,31 @@
+:root{
+  --bg: #1e1e1e;
+  --accent: #00ffea;
+}
+
+* { box-sizing: border-box }
+html,body,#root { height: 100% }
+body {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg);
+  color: var(--accent);
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.clock { text-align: center }
+#time { font-size: 6vw; min-font-size: 32px }
+.tz-select {
+  font-family: inherit;
+  font-size: 14px;
+  padding: 6px 8px;
+  border-radius: 6px;
+  border: 1px solid rgba(255,255,255,0.08);
+  background: rgba(255,255,255,0.02);
+  color: var(--accent);
+  margin-left: 8px;
+}
+
+.tz-select:focus { outline: 2px solid rgba(0,255,234,0.12) }
